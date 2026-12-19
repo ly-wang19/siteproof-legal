@@ -19,32 +19,34 @@
   <div class="wrap">
     <div class="card">
       <h1>Privacy Policy — SiteProof</h1>
-      <p class="meta">Effective Date: December 6, 2026 · Last Updated: December 12, 2026</p>
+      <p class="meta">Effective Date: December 6, 2026 · Last Updated: December 19, 2026</p>
 
-      <p>SiteProof ("the App") is engineered with a 100% on-device, offline-first architecture. We do not require user accounts, we do not operate backend servers that collect your project records, and we do not integrate advertising or behavioral tracking SDKs.</p>
+      <p>SiteProof ("the App") is built with an offline-first architecture. We do not require user accounts, we do not sell your jobsite records, and we do not integrate advertising or cross-app behavioral tracking SDKs.</p>
 
       <h2>1. On-Device Data Processing &amp; Storage</h2>
-      <p>All inspection projects, jobsite photos, PencilKit annotations, timestamp/address watermarks, client finger signatures, company branding logos, and exported PDF or CSV reports are created and stored exclusively on your local iOS device. We never transmit, inspect, or sell your jobsite data.</p>
+      <p>Your inspection projects, jobsite photos, PencilKit annotations, timestamp/address watermarks, client finger signatures, company logos, quote drafts, and exported PDF or CSV reports are stored locally on your iOS device by default.</p>
 
-      <h2>2. Device Permissions We Request</h2>
+      <h2>2. Optional Cloud AI Photo-to-Quote Scope Naming (Version 2.0+)</h2>
+      <p>When you explicitly opt in and tap to generate AI repair-scope suggestions in Quote Studio, SiteProof re-encodes the selected site photo to strip all EXIF and GPS location metadata and scales it down to at most 1024px before transmitting it over HTTPS to our secure multimodal inference gateway (<code>suishiai.com</code>) solely to suggest editable repair-item names. We do not transmit your client names, addresses, or pricing, and we do not use your photos for advertising or model training. You can decline cloud AI or turn it off anytime in Settings and enter all quote items manually offline.</p>
+
+      <h2>3. Device Permissions We Request</h2>
       <ul>
-        <li><strong>Microphone and speech recognition (optional)</strong> — In version 1.2 and later, tapping Dictate on this device in Site walkthrough lets you speak inspection notes. SiteProof requests on-device recognition only. It does not save recordings or send audio to a server. If local speech recognition is unavailable or you decline access, you can type or paste notes instead.</li>
-        <li><strong>Walkthrough drafts</strong> — Inspect and edit the suggested items before saving. The app adds only the items you confirm, including any photos you attach, to the selected project. Cancel and discard to leave the project unchanged.</li>
-        <li><strong>Camera:</strong> Used solely when you capture jobsite Before/After photos inside the App.</li>
-        <li><strong>Photo Library:</strong> Used solely when you import existing photos or choose a company logo image for your PDF report letterhead.</li>
-        <li><strong>Location (When In Use — Optional):</strong> Used solely on-device via Apple CoreLocation to look up your jobsite street address and coordinates for photo watermark stamping. You can decline location permission and lock street addresses manually at any time.</li>
+        <li><strong>Microphone &amp; Speech Recognition (optional):</strong> When you tap Dictate in Site Walkthrough, SiteProof uses on-device speech recognition to convert spoken notes into editable punch items. Audio is not recorded or uploaded.</li>
+        <li><strong>Camera:</strong> Used when you capture jobsite Before/After proof photos or damage photos for quote drafts.</li>
+        <li><strong>Photo Library:</strong> Used when you select existing jobsite photos or a company logo image for PDF reports and quotes.</li>
+        <li><strong>Location (When In Use — Optional):</strong> Used on-device via Apple CoreLocation to stamp jobsite street addresses and coordinates onto punch-list photos. You can decline location access and enter addresses manually anytime.</li>
       </ul>
 
-      <h2>3. In-App Purchases &amp; Subscriptions</h2>
-      <p>All purchases, free trials, renewals, and purchase restorations are handled directly by Apple via StoreKit 2. We never access or store your payment card or Apple Account billing credentials.</p>
+      <h2>4. In-App Purchases, Subscriptions &amp; Consumable AI Top-Ups</h2>
+      <p>All subscriptions (Annual Pro with 3-day free trial, Weekly Pro), legacy Lifetime restores, and consumable AI top-up packs are processed directly by Apple via StoreKit 2. To meter cloud AI allowances accurately and prevent fraud, the App sends Apple's signed StoreKit 2 transaction proof (JWS) and a random, app-local anonymous device identifier (not IDFA or IDFV) to our gateway. We never access or store your payment card or Apple Account billing credentials.</p>
 
-      <h2>4. Third-Party Tracking &amp; Analytics</h2>
-      <p>SiteProof contains zero third-party ad networks, analytics SDKs, or cross-app trackers. App Tracking Transparency is not required because no tracking occurs.</p>
+      <h2>5. Anonymous Product Interaction Telemetry &amp; Zero Tracking</h2>
+      <p>SiteProof records minimal, non-linked product interaction events (such as onboarding completion and export events) to improve app reliability and onboarding clarity. We contain zero third-party ad networks or cross-app trackers.</p>
 
-      <h2>5. Deleting Your Data</h2>
-      <p>You control 100% of your local data. Delete individual items or projects anytime, wipe all local data in <em>Settings &gt; Delete All Local Projects &amp; Photos</em>, or uninstall the App.</p>
+      <h2>6. Deleting Your Data</h2>
+      <p>You control 100% of your local data. Delete individual items, quotes, or projects anytime, wipe all local data in <em>Settings</em>, or uninstall the App.</p>
 
-      <h2>6. Contact Us</h2>
+      <h2>7. Contact Us</h2>
       <p>Questions about this Privacy Policy? Email <a href="mailto:wly999666@gmail.com">wly999666@gmail.com</a> or visit our <a href="./support.html">Support Page</a>.</p>
     </div>
   </div>
